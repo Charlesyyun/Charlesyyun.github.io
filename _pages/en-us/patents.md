@@ -7,6 +7,10 @@ permalink: /patents/
 nav: true
 nav_order: 5
 ---
+### [A Method for Partial Order Analysis Across Multiple Explainers Based on Shadow Calibration]({{ '/patent/2026-09-04-patent-13/' | relative_url }})
+
+Ye, Y., Li, Z., Miao, T., Cao, S., Fang, B., & Guo, T. (2026) A Method for Partial Order Analysis Across Multiple Explainers Based on Shadow Calibration. Authorised No.: CN122862951B, Patent No.: ZL202611364440.4, November 17, 2026.
+
 ### [A Traffic Data Imputation Method Based on a Context-Enhanced Graph Network]({{ '/patent/2026-08-27-patent-12/' | relative_url }})
 
 Ye, Y., Fang, B., Guo, T., Cao, S., Miao, T., & Li, Z. (2026) A Traffic Data Imputation Method Based on a Context-Enhanced Graph Network. Authorised No.: CN122796375B, Patent No.: ZL202611281492.5, November 3, 2026.

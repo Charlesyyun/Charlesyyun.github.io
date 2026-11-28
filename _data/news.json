@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-17",
+    "en": "Patent granted! Congratulations to our team on the grant of our invention patent, *A Method for Partial Order Analysis Across Multiple Explainers Based on Shadow Calibration* (Authorised No. CN122862951B).",
+    "zh": "祝贺课题组的发明专利“一种基于影子校准的多解释器偏序分析方法”成功获得授权！授权公告号：CN122862951B。",
+    "audience": [
+      "personal",
+      "lab"
+    ]
+  },
+  {
     "date": "2026-11-03",
     "en": "Patent authorized! Congratulations on the successful authorisation of our invention patent ‘*A Traffic Data Imputation Method Based on a Context-Enhanced Graph Network*’! Authorised No.: CN122796375B.",
     "zh": "祝贺课题组的发明专利“一种基于上下文增强图网络的交通数据填补方法”成功获得授权！授权公告号：CN122796375B。",
