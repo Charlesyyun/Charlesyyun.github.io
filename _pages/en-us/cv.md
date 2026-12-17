@@ -48,6 +48,7 @@ nav_order: 7
 🎖 Honors and Awards
 ======
 * 2026
+  * Award in recognition of Outstanding Efficiency and Teamwork, UCL Centre for Global Infrastructure Resilience (December 2026)
   * Marie Skłodowska-Curie Actions - Seal of Excellence, European Commission Horizon Europe
 * 2025
   * Zhejiang Province Young Talent Support Program, Zhejiang, China
